@@ -65,9 +65,9 @@ address { font-style: normal; }
 .hero-img { width: 100%; height: 100%; object-fit: cover; object-position: center; opacity: 0.35; }
 .hero-overlay { position: absolute; inset: 0; background: linear-gradient(120deg, rgba(26,42,74,0.9) 0%, rgba(26,42,74,0.6) 60%, rgba(17,30,53,0.85) 100%); }
 .hero-content { position: relative; z-index: 1; color: #fff; padding: 80px 24px; max-width: 700px; }
-.hero-eyebrow { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; opacity: 0.95; }
+.hero-eyebrow { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; }
 .hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(2.3rem, 5vw, 3.8rem); font-weight: 700; line-height: 1.15; margin-bottom: 20px; }
-.hero-desc { font-size: 1.05rem; opacity: 0.8; margin-bottom: 36px; line-height: 1.75; max-width: 560px; }
+.hero-desc { font-size: 1.05rem; color: rgba(255,255,255,0.92); margin-bottom: 36px; line-height: 1.75; max-width: 560px; }
 .hero-actions { display: flex; gap: 16px; flex-wrap: wrap; }
 
 /* WHY */
@@ -97,11 +97,11 @@ address { font-style: normal; }
 /* AREAS */
 .areas { padding: 96px 0; background: var(--navy); color: #fff; }
 .areas .section-header h2 { color: #fff; }
-.areas .section-header p { color: rgba(255,255,255,0.65); }
+.areas .section-header p { color: rgba(255,255,255,0.85); }
 .areas-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; }
 .area-card { border: 1px solid rgba(255,255,255,0.12); border-radius: var(--radius); padding: 20px 18px; text-align: center; transition: background var(--transition), border-color var(--transition); }
 .area-card:hover { background: rgba(201,168,76,0.1); border-color: var(--gold); }
-.area-card h3 { font-size: 0.95rem; font-weight: 600; color: rgba(255,255,255,0.85); }
+.area-card h3 { font-size: 0.95rem; font-weight: 600; color: #fff; }
 .area-card:hover h3 { color: var(--gold); }
 
 /* OFFICES */
@@ -141,7 +141,7 @@ address { font-style: normal; }
 .footer-logo { height: 38px; width: auto; margin-bottom: 14px; filter: brightness(0) invert(1); opacity: 0.9; }
 .footer-brand p { font-size: 0.83rem; opacity: 0.55; line-height: 1.7; }
 .footer-dre { font-size: 0.75rem; opacity: 0.4; margin-top: 8px; }
-.footer-links h4, .footer-contact h4 { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--gold); margin-bottom: 16px; }
+.footer-links h3, .footer-contact h3 { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--gold); margin-bottom: 16px; }
 .footer-links ul { display: flex; flex-direction: column; gap: 10px; }
 .footer-links a { font-size: 0.88rem; opacity: 0.65; transition: opacity var(--transition); }
 .footer-links a:hover { opacity: 1; }
