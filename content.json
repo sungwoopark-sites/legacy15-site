@@ -1,0 +1,44 @@
+{
+  "business_name": "Legacy 15 Real Estate Brokers",
+  "phone": "(949) 709-1300",
+  "email": null,
+  "dre_license": "01862581",
+  "broker": "Meredith Lancona, CA DRE# 01415935",
+  "founded": "2009",
+  "offices": [
+    {
+      "name": "Rancho Santa Margarita",
+      "address": "22521 Avenida Empresa Suites 100 & 102, Rancho Santa Margarita, CA 92688"
+    },
+    {
+      "name": "Newport Beach (Newport Office Center)",
+      "address": "2901 W. Coast Highway, Suite 200, Newport Beach, CA 92663"
+    }
+  ],
+  "areas_served": [
+    "Aliso Viejo",
+    "Coto de Caza",
+    "Ladera Ranch",
+    "Laguna Niguel",
+    "Lake Forest",
+    "Mission Viejo",
+    "Rancho Santa Margarita",
+    "San Juan Capistrano",
+    "Trabuco Canyon",
+    "Beach Cities"
+  ],
+  "about_text": "Legacy 15 Real Estate Brokers is an independent, boutique, full service real estate brokerage originating in Orange County, CA in 2009. Legacy 15 Real Estate Brokers prides itself on their collaborative culture that inspires dynamic marketing techniques, social media expertise, state of the art technology and of course outstanding customer service at the forefront of our vision. Our 'Team Focus' along with the design and tech-forward approach has enabled our brokerage to become a prominent leader in the Southern California real estate markets and beyond. A unique real estate brokerage with the robust support of 15 brokers/owners for our real estate agents and staff.",
+  "tagline": "Find Your Southern California Home with Legacy 15 Real Estate Brokers",
+  "services": ["Buying", "Selling", "Financing"],
+  "testimonials": [],
+  "brand_colors": {
+    "primary": "#1a2a4a",
+    "secondary": "#c9a84c"
+  },
+  "original_url": "https://www.legacy15.com/",
+  "images_downloaded": [
+    "assets/images/logo.png",
+    "assets/images/hero-office.png"
+  ],
+  "scraping_notes": "No email found on original site. No testimonials on original site. 2 office locations. DRE license #01862581."
+}
